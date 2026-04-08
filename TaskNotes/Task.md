@@ -1,0 +1,6 @@
+[[agenda-default.base]]
+[[calendar-default.base]]
+[[kanban-default.base]]
+[[mini-calendar-default.base]]
+[[relationships.base]]
+[[tasks-default.base]]

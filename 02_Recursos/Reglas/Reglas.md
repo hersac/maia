@@ -1,0 +1,8 @@
+- Siempre se debe escribir y responder en español
+- Siempre desarrollar en idioma español, con nombres descriptivos constituidos por 1–3 palabras. Evitar en lo máximo, tener una sola palabra a no ser que se un método crud o mas de 3 ya que se hace muy largo
+- No escribir comentarios en el código salvo que sea una función, helper, utilidad o método reutilizado en otro archivo
+- Las funciones deben contener máximo 50 lineas de código como contenido, si se excede, se debe dividir manteniendo el nombre de la función original
+- Las funciones que tengan mas del 70% de código sin llamadas a la base de datos, y a la vez son iteraciones, validaciones if, construcción de objetos, cálculos de números o fomateos deben ser migrados a un helper como primera instancia, util si es global, o método privado si contiene llamadas de datos o ejecuciones asíncronas.
+- Evitar if anidados o máximo un nivel, a su vez y evita completamente else if, switch y evaluar si es exclusivamente necesario aplicar un else.
+- Si se detecta mutabilidad dentro del código, avisar y ofrecer una solución temporal 
+- Si se trabaja con Javascript / Typescipt se debe evitar la anidacion de array function. Siempre se debe de utilizar un solo array functions. Si son datos muy pesados o demasiados registros se deben trabar con for o for each tradicionales. si se deben hacer varias anidaciones verificar la utilización de Maps()
