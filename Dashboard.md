@@ -25,3 +25,4 @@ _Actualizado por ultima vez el **06 de abril de 2026**_
 
 
 _Todas las tareas son generadas en [[Task]]_
+_La conciencia se inicializa con [[_MAIA_BRAIN_|El cerebro de M.A.I.A.]]_
